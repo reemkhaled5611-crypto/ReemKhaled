@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work · Reem Khaled</title>
+<meta name="description" content="Projects by Reem Khaled: branding, social media, printed media, UI/UX and motion graphics.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reem Khaled – Graphic designer">
+<meta property="og:description" content="Branding, print and social media design. See the work and get in touch.">
+<meta property="og:url" content="https://reemkhaled5611-crypto.github.io/ReemKhaled/">
+<meta property="og:image" content="https://reemkhaled5611-crypto.github.io/ReemKhaled/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3FD1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<header class="hero small">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="index.html">Reem Khaled</a>
+      <ul>
+        <li><a href="work.html" aria-current="page">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <h1><span>Work</span></h1>
+    <p class="lede">Branding, social media, print, UI and motion. Pick a category, scroll sideways and tap a project to open it.</p>
+  </div>
+</header>
+<div class="tear" aria-hidden="true"></div>
+
+<main>
+  <section aria-label="All projects" class="worksec">
+    <div class="wrap">
+      <div class="tabs" id="filters" role="group" aria-label="Filter projects"></div>
+      <p class="muted hint" id="count" aria-live="polite"></p>
+    </div>
+    <div class="stripw">
+        <div class="strip" id="strip-work" tabindex="0" role="region" aria-label="Projects, scroll sideways"></div>
+        <div class="sbtns"><button class="sbtn" type="button" data-dir="-1" aria-controls="strip-work" aria-label="Scroll back"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="sbtn" type="button" data-dir="1" aria-controls="strip-work" aria-label="Scroll forward"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+    <div class="wrap"><div class="btns" style="margin-top:.5rem"><a class="btn main" style="border-color:var(--ink)" href="https://www.behance.net/gallery/253563167/My-portfolio" target="_blank" rel="noopener">See everything on Behance</a></div></div>
+  </section>
+<dialog id="viewer" aria-labelledby="v-title">
+    <div class="vtop"><div><h3 id="v-title"></h3><p class="muted" id="v-meta"></p></div><button class="vclose" id="v-close" type="button">Close</button></div>
+    <div class="vbody">
+      <p class="vdesc" id="v-desc"></p>
+      <ul class="tags" id="v-tags"></ul>
+      <ul class="jump" id="v-jump" aria-label="Jump to a page"></ul>
+      <p class="zhelp"><span class="zh-d">Click any image to see it full size.</span><span class="zh-m">Tap a page to see its images full size.</span></p>
+      <div class="slides" id="v-slides"></div>
+      <div class="vfoot"><button class="btn" id="v-close2" type="button" style="border-color:var(--ink)">Close project</button></div>
+    </div>
+  </dialog>
+<dialog id="zoom" aria-label="Full size image">
+    <div class="zbar"><span id="z-count"></span>
+      <div class="zbtns"><button type="button" id="z-out" aria-label="Zoom out">&minus;</button><button type="button" id="z-fit">Fit</button><button type="button" id="z-in" aria-label="Zoom in">+</button><button type="button" id="z-close" class="zclose">Close</button></div></div>
+    <div class="zwrap" id="z-wrap"><img id="z-img" alt="" draggable="false"></div>
+    <button class="arr l" id="z-l" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arr r" id="z-r" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <p class="zhint" id="z-hint">Scroll or pinch to zoom, drag to move, double-click to zoom in</p>
+  </dialog>
+</main>
+<footer><div class="wrap fgrid"><span>© 2026 Reem Khaled. Based in Egypt.</span><span><a href="work.html">Work</a> · <a href="about.html">About</a> · <a href="about.html#contact">Contact</a></span></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
